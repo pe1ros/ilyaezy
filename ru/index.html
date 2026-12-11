@@ -51,6 +51,7 @@
           "Node.js",
           "NestJS",
           "Express",
+          "Go",
           "PostgreSQL",
           "MongoDB",
           "Python",
@@ -1739,7 +1740,7 @@
           </h1>
           <p class="hero-sub h-anim" style="transition-delay: 0.35s" data-i18n="heroSub">
             Разрабатываю веб-, мобильные и backend-системы: React и React Native, Node.js (Express,
-            NestJS) и Python (FastAPI), C++ и нативный код под iOS и Android —
+            NestJS), Go и Python (FastAPI), C++ и нативный код под iOS и Android —
             <em>от архитектуры до релиза в продакшен</em>. Ниже — проекты, стек, опыт и контакты.
           </p>
         </div>
@@ -1856,6 +1857,14 @@
           <div class="proj">
             <div class="prow" role="button" tabindex="0">
               <span class="p-num">/001</span>
+              <h3 class="p-title">Eatcode</h3>
+              <span class="p-cat">Продукт · приложение + backend</span
+              ><span class="p-year">2026</span><span class="p-arrow">→</span>
+            </div>
+          </div>
+          <div class="proj">
+            <div class="prow" role="button" tabindex="0">
+              <span class="p-num">/002</span>
               <h3 class="p-title">Submindy</h3>
               <span class="p-cat">Продукт · приложение + backend</span
               ><span class="p-year">2025–26</span><span class="p-arrow">→</span>
@@ -1863,7 +1872,7 @@
           </div>
           <div class="proj">
             <div class="prow" role="button" tabindex="0">
-              <span class="p-num">/002</span>
+              <span class="p-num">/003</span>
               <h3 class="p-title">Glyph OCR</h3>
               <span class="p-cat">Open source · OCR на устройстве</span
               ><span class="p-year">2026</span><span class="p-arrow">→</span>
@@ -1871,7 +1880,7 @@
           </div>
           <div class="proj">
             <div class="prow" role="button" tabindex="0">
-              <span class="p-num">/003</span>
+              <span class="p-num">/004</span>
               <h3 class="p-title">Yamap Lite</h3>
               <span class="p-cat">Open source · карты</span><span class="p-year">2025–26</span
               ><span class="p-arrow">→</span>
@@ -1879,7 +1888,7 @@
           </div>
           <div class="proj">
             <div class="prow" role="button" tabindex="0">
-              <span class="p-num">/004</span>
+              <span class="p-num">/005</span>
               <h3 class="p-title">Renova</h3>
               <span class="p-cat">InsurTech · приложение для застрахованных</span
               ><span class="p-year">2023</span><span class="p-arrow">→</span>
@@ -1887,7 +1896,7 @@
           </div>
           <div class="proj">
             <div class="prow" role="button" tabindex="0">
-              <span class="p-num">/005</span>
+              <span class="p-num">/006</span>
               <h3 class="p-title">NissiSpace</h3>
               <span class="p-cat">EdTech · LMS · приложение + backend</span
               ><span class="p-year">2021</span><span class="p-arrow">→</span>
@@ -1895,7 +1904,7 @@
           </div>
           <div class="proj">
             <div class="prow" role="button" tabindex="0">
-              <span class="p-num">/006</span>
+              <span class="p-num">/007</span>
               <h3 class="p-title">SnapBooks</h3>
               <span class="p-cat">FinTech · AI-бухгалтерия</span><span class="p-year">2021</span
               ><span class="p-arrow">→</span>
@@ -1903,7 +1912,7 @@
           </div>
           <div class="proj">
             <div class="prow" role="button" tabindex="0">
-              <span class="p-num">/007</span>
+              <span class="p-num">/008</span>
               <h3 class="p-title">MyCointainer</h3>
               <span class="p-cat">Crypto · стейкинг</span><span class="p-year">2019–21</span
               ><span class="p-arrow">→</span>
@@ -1972,7 +1981,7 @@
             </p>
             <div class="g-tags">
               <span>React Native</span><span>TypeScript</span><span>MobX-State-Tree</span
-              ><span>Node.js</span><span>PostgreSQL</span><span>RabbitMQ</span
+              ><span>Node.js</span><span>Go</span><span>PostgreSQL</span><span>RabbitMQ</span
               ><span>OpenAI API</span>
             </div>
           </div>
@@ -2239,6 +2248,7 @@
         const ASSET_ROOT = document.documentElement.dataset.root || '';
         const IMG = Object.fromEntries(
           Object.entries({
+            eatcode: 'eatcode.jpg',
             submindy: 'submindy.jpg',
             glyph: 'glyph.jpg',
             yamap: 'yamap.jpg',
@@ -2257,6 +2267,51 @@
         const PROJECTS = [
           {
             num: '001',
+            media: { t: 'img', src: IMG.eatcode, fit: true, frame: true, alt: 'Eatcode' },
+            title: 'Eatcode',
+            year: '2026',
+            org: 'Eatcode',
+            cat: { ru: 'Продукт · приложение + backend', en: 'Product · app + backend' },
+            desc: {
+              ru: 'Eatcode — сканер составов продуктов для iOS и Android: по штрихкоду или фото этикетки показывает каждый ингредиент на своём уровне — от опасного до полезного — с аллергенами и ссылками на официальные источники (EFSA, ВОЗ, IARC, EUR-Lex, ТР ЕАЭС, FDA). Без регистрации и рекламы, 6 языков. Собственный продукт целиком: приложение, backend, справочник ингредиентов и прод-сервер. Вышел в App Store, Android — в тестировании в Google Play.',
+              en: 'Eatcode is an iOS and Android food label scanner: from a barcode or a photo of the label it shows every ingredient at its own level — from dangerous to beneficial — with allergens and links to official sources (EFSA, WHO, IARC, EUR-Lex, FDA). No sign-up, no ads, 6 languages. My own product end to end: the app, the backend, the ingredient database and the production server. Live on the App Store; Android is in testing on Google Play.',
+            },
+            role: {
+              ru: 'Автор продукта: приложение, backend, инфраструктура',
+              en: 'Sole author: app, backend, infrastructure',
+            },
+            facts: {
+              ru: [
+                'распознавание состава на устройстве через собственную библиотеку react-native-glyph-ocr — фото не покидает телефон',
+                'backend на NestJS: разбор составов, справочник ингредиентов с уровнями по правилам из фактов, воркеры на BullMQ',
+                'ИИ (Claude) разбирает незнакомые слова и исследует новые вещества только по официальным сайтам; такие оценки помечаются до проверки человеком',
+                'без аккаунтов: лимит на устройство через App Attest и Play Integrity; PostgreSQL, Redis, Docker, Sentry, алерты в Telegram',
+              ],
+              en: [
+                'on-device ingredient list recognition with my own react-native-glyph-ocr library — the photo never leaves the phone',
+                'NestJS backend: ingredient parsing, an ingredient database with rule-based levels, BullMQ workers',
+                'AI (Claude) resolves unfamiliar words and researches new substances on official sites only; such assessments stay flagged until a person reviews them',
+                'no accounts: per-device limits via App Attest and Play Integrity; PostgreSQL, Redis, Docker, Sentry, Telegram alerts',
+              ],
+            },
+            stack: [
+              'React Native',
+              'TypeScript',
+              'MobX',
+              'VisionCamera',
+              'Nitro Modules',
+              'NestJS',
+              'PostgreSQL',
+              'Prisma',
+              'Redis',
+              'BullMQ',
+              'Claude API',
+              'Docker',
+            ],
+            links: [{ l: 'App Store', u: 'https://apps.apple.com/app/id6840249911' }],
+          },
+          {
+            num: '002',
             media: { t: 'img', src: IMG.submindy, fit: true, frame: true, alt: 'Submindy' },
             title: 'Submindy',
             year: '2025–26',
@@ -2300,10 +2355,20 @@
               'Next.js',
               'Docker',
             ],
-            links: [{ l: 'submindy.com', u: 'https://submindy.com/' }],
+            links: [
+              { l: 'App Store', u: 'https://apps.apple.com/app/id6835789592' },
+              {
+                l: 'Google Play',
+                u: 'https://play.google.com/store/apps/details?id=com.ezy.submindy',
+              },
+              {
+                l: 'submindy.com',
+                u: { ru: 'https://submindy.com/ru', en: 'https://submindy.com/en' },
+              },
+            ],
           },
           {
-            num: '002',
+            num: '003',
             media: {
               t: 'img',
               src: IMG.glyph,
@@ -2352,7 +2417,7 @@
             ],
           },
           {
-            num: '003',
+            num: '004',
             media: {
               t: 'img',
               src: IMG.yamap,
@@ -2396,7 +2461,7 @@
             ],
           },
           {
-            num: '004',
+            num: '005',
             media: { t: 'img', src: IMG.renova, alt: 'Renova' },
             title: 'Renova',
             year: '2023',
@@ -2444,7 +2509,7 @@
             ],
           },
           {
-            num: '005',
+            num: '006',
             media: { t: 'img', src: IMG.nissi, fit: true, frame: true, alt: 'NissiSpace' },
             title: 'NissiSpace',
             year: '2021',
@@ -2486,7 +2551,7 @@
             ],
           },
           {
-            num: '006',
+            num: '007',
             media: { t: 'img', src: IMG.snap, fit: true, alt: 'SnapBooks' },
             title: 'SnapBooks',
             year: '2021',
@@ -2516,7 +2581,7 @@
             ],
           },
           {
-            num: '007',
+            num: '008',
             media: { t: 'logo', src: IMG.myc, w: '24%', rnd: true, alt: 'MyCointainer' },
             title: 'MyCointainer',
             year: '2019–21',
@@ -2590,6 +2655,7 @@
               'TypeScript',
               'MobX-State-Tree',
               'Node.js',
+              'Go',
               'PostgreSQL',
               'RabbitMQ',
               'OpenAI API',
@@ -2694,6 +2760,7 @@
           'React Native',
           'Node.js',
           'NestJS',
+          'Go',
           'Python',
           'C++',
           'Objective-C',
@@ -2727,6 +2794,7 @@
             'Node.js',
             'Express',
             'NestJS',
+            'Go',
             'Python',
             'FastAPI',
             'C++',
@@ -2804,8 +2872,8 @@
             en: '<b>[</b> SENIOR FULLSTACK DEVELOPER · UTC+3 <b>]</b>',
           },
           heroSub: {
-            ru: 'Разрабатываю веб-, мобильные и backend-системы: React и React Native, Node.js (Express, NestJS) и Python (FastAPI), C++ и нативный код под iOS и Android — <em>от архитектуры до релиза в продакшен</em>. Ниже — проекты, стек, опыт и контакты.',
-            en: 'I build web, mobile and backend systems: React and React Native, Node.js (Express, NestJS) and Python (FastAPI), C++ and native iOS and Android code — <em>from architecture to production release</em>. Below: projects, stack, experience and contacts.',
+            ru: 'Разрабатываю веб-, мобильные и backend-системы: React и React Native, Node.js (Express, NestJS), Go и Python (FastAPI), C++ и нативный код под iOS и Android — <em>от архитектуры до релиза в продакшен</em>. Ниже — проекты, стек, опыт и контакты.',
+            en: 'I build web, mobile and backend systems: React and React Native, Node.js (Express, NestJS), Go and Python (FastAPI), C++ and native iOS and Android code — <em>from architecture to production release</em>. Below: projects, stack, experience and contacts.',
           },
           scroll: { ru: 'листайте вниз', en: 'scroll down' },
           since: { ru: 'в продакшене с ' + NUM.since, en: 'shipping since ' + NUM.since },
@@ -3369,7 +3437,7 @@
             [['pr', '  exp'], ...str(ru ? yrsRu(NUM.years) : NUM.years + '+ years')],
             [['pr', '  tz'], ...str('UTC+3')],
             [['pr', '  stack'], ...arr(['TypeScript', 'React', 'React Native', 'Node.js'])],
-            [['pr', '  also'], ...arr(['Python', 'C++'])],
+            [['pr', '  also'], ...arr(['Go', 'Python', 'C++'])],
             [['pr', '  db'], ...arr(['PostgreSQL', 'MongoDB'])],
             [['pr', '  native'], ...arr(['Obj-C', 'Swift', 'Java', 'Kotlin'])],
             [
@@ -3513,6 +3581,8 @@
           ['Zod', 'TypeScript'],
           ['OpenAI API', 'Python'],
           ['Playwright', 'Node.js'],
+          ['Go', 'RabbitMQ'],
+          ['Go', 'PostgreSQL'],
           ['Docker', 'Nginx'],
           ['Express', 'Swagger'],
           ['React', 'Vite'],
@@ -3959,7 +4029,7 @@
                     '<a class="btn' +
                     (j === 0 ? ' solid' : '') +
                     '" href="' +
-                    k.u +
+                    L(k.u) +
                     '" target="_blank" rel="noopener noreferrer">' +
                     L(k.l) +
                     ' ↗</a>',
